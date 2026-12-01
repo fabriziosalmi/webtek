@@ -84,13 +84,10 @@
                     <div class="iframe-responsive-wrapper">
                         <img class="iframe-ratio" src="data:image/gif;base64,R0lGODlhEAAJAIAAAP///wAAACH5BAEAAAAALAAAAAAQAAkAAAIKhI+py+0Po5yUFQA7"/>
 
-                        <div id="twtv">
-                            <div class="twitch-gate">
-                                <p>Le lecteur et le chat sont fournis par Twitch (USA). Rien n'est demand&eacute; &agrave; Twitch tant que vous ne cliquez pas.
-                                <a href="/privacy.html">Confidentialit&eacute;</a></p>
-                                <button type="button" id="twitch-load">Charger le lecteur et le chat Twitch</button>
-                            </div>
-                        </div>
+                        <div style="position:absolute;top:0;left:0;right:0;text-align:center;padding:32px 12px;background:#111;color:#eee;">
+<p style="color:#eee;margin:0 0 12px;">Le direct et le chat de la cha&icirc;ne ftkradio sont sur Twitch.</p>
+<a href="https://www.twitch.tv/ftkradio" target="_blank" rel="noopener noreferrer" style="color:#fff;text-decoration:underline;">Ouvrir ftkradio sur Twitch</a>
+</div>
 			
 
                     </div>
@@ -98,7 +95,7 @@
                 <div class="col-4">
                     <div class="iframe-responsive-wrapper">
                         <img class="iframe-chat" src="data:image/gif;base64,R0lGODlhEAAJAIAAAP///wAAACH5BAEAAAAALAAAAAAQAAkAAAIKhI+py+0Po5yUFQA7"/>        
-                        <div id="twchat"></div>
+                        
                     </div>
                 </div>
             </div>
@@ -111,27 +108,5 @@
 
 
     </body>
-    <script type="text/javascript">
-        // Twitch is contacted only after this click.
-        document.getElementById('twitch-load').addEventListener('click', function () {
-            document.getElementById('twtv').textContent = '';
-            var chat = document.createElement('iframe');
-            chat.id = 'ftkradio';
-            chat.title = 'Chat Twitch ftkradio';
-            chat.src = 'https://www.twitch.tv/embed/ftkradio/chat?parent=webtek.live';
-            chat.width = 420;
-            chat.height = 510;
-            chat.setAttribute('frameborder', '0');
-            chat.setAttribute('scrolling', 'no');
-            document.getElementById('twchat').appendChild(chat);
-            var script = document.createElement('script');
-            script.src = 'https://player.twitch.tv/js/embed/v1.js';
-            script.onload = function () {
-                var player = new Twitch.Player('twtv', { width: 1280, height: 720, channel: 'ftkradio', parent: ['webtek.live'] });
-                player.setVolume(0.8);
-            };
-            document.body.appendChild(script);
-        });
-    </script>
     <script src="js/scr.js" type="text/javascript"></script>
 </html>

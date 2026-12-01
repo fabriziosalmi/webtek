@@ -25,34 +25,6 @@ img {
     min-height:500px!important;
 }
 
-.twitch-gate {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 12px;
-    text-align: center;
-    background: #111;
-    color: #eee;
-}
-.twitch-gate p { margin: 0; max-width: 40em; color: #eee; }
-.twitch-gate a { color: #fff; text-decoration: underline; }
-.twitch-gate button {
-    padding: 10px 18px;
-    border: 1px solid #eee;
-    border-radius: 4px;
-    background: #6441a5;
-    color: #fff;
-    font: inherit;
-    cursor: pointer;
-}
-
 .iframe-responsive-wrapper iframe {
     position: absolute;
     top: 0;
